@@ -1,0 +1,7 @@
+Title: Busy
+Characters:
+- Nell: girl
+- Otto: robot
+Scene: home
+Narrator: Nell picked up a cookie, ate it, drank some milk, and then hugged Otto while Otto waved and jumped and spun.
+Nell: Done!

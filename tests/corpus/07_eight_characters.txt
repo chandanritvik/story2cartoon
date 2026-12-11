@@ -1,0 +1,22 @@
+Title: Crowd
+Characters:
+- Ann: girl
+- Ben: boy
+- Cat: cat
+- Dan: dog
+- Eve: woman
+- Fox: fox
+- Gus: robot
+- Hal: old man
+Scene: park
+Ann: Everyone line up!
+[They dance]
+Ben: This is crowded.
+[Fox runs to Ann]
+[Gus walks to Hal]
+[Dan jumps]
+Hal (angry): Stop pushing!
+[Eve hugs Cat]
+[Ben throws the ball to Hal]
+[Ann kicks the ball to Dan]
+Cat (laugh): <laugh> What a party!

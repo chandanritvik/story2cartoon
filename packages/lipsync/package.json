@@ -1,0 +1,29 @@
+{
+  "name": "@story2cartoon/lipsync",
+  "version": "0.1.0",
+  "description": "Mouth animation from speech: loudness envelope and zero-crossing brightness tracks from raw samples, or plausible syllable timing from text alone.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "lipsync",
+    "lip-sync",
+    "animation",
+    "speech",
+    "viseme"
+  ],
+  "license": "MIT",
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@story2cartoon/util": "^0.1.0"
+  }
+}

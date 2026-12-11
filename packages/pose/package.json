@@ -1,0 +1,30 @@
+{
+  "name": "@story2cartoon/pose",
+  "version": "0.1.0",
+  "description": "Deterministic 2D character pose engine: planted-foot walk/run cycles, layered emotions, actions and lip-sync, pose-to-pose keyframes and a zero-lag temporal filter with follow-through.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "animation",
+    "procedural",
+    "walk-cycle",
+    "ik",
+    "pose",
+    "2d"
+  ],
+  "license": "MIT",
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@story2cartoon/util": "^0.1.0"
+  }
+}

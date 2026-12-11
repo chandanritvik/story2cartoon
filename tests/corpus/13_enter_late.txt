@@ -1,0 +1,10 @@
+Title: Late
+Characters:
+- Pam: woman
+- Rod: man
+Scene: home
+Pam: Where is Rod?
+[Pam thinks]
+[Rod enters]
+Rod (happy): Sorry I'm late!
+[Rod hugs Pam]

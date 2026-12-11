@@ -1,0 +1,31 @@
+{
+  "name": "@story2cartoon/score",
+  "version": "0.1.0",
+  "description": "Music composed in code for the Web Audio API: synthesized piano, electric piano, plucked guitar and upright bass, string pads, brushed and lo-fi drums and generated reverb, arranged with chord progressions, voice leading, motifs and cadences in cinematic, jazz, acoustic and lo-fi styles.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "music",
+    "procedural",
+    "generative",
+    "web-audio",
+    "soundtrack",
+    "karplus-strong",
+    "synthesis"
+  ],
+  "license": "MIT",
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@story2cartoon/util": "^0.1.0"
+  }
+}

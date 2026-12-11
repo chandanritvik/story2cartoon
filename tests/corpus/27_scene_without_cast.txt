@@ -1,0 +1,9 @@
+Title: Empty Rooms
+Scene: forest, night
+Narrator: The forest was empty.
+Scene: city
+Narrator: So was the city.
+Characters:
+- Lone: girl
+Scene: park
+Lone: Hello?

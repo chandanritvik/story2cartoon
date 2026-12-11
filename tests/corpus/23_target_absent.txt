@@ -1,0 +1,11 @@
+Title: Missing
+Characters:
+- Ron: boy
+- Sue: girl
+Scene: park
+Ron: Where is Sue?
+Scene: beach
+Sue: Hi Ron!
+[Sue throws the ball to Ron]
+[Sue hugs Ron]
+[Sue runs to Ron]

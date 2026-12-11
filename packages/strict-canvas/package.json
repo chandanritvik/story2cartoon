@@ -1,0 +1,26 @@
+{
+  "name": "@story2cartoon/strict-canvas",
+  "version": "0.1.0",
+  "description": "A strict CanvasRenderingContext2D stand-in for tests: throws on NaN/Infinity coordinates, negative radii, bad gradients and unbalanced save/restore, which real canvases silently ignore.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "canvas",
+    "testing",
+    "mock",
+    "nan",
+    "headless"
+  ],
+  "license": "MIT",
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/"
+  }
+}

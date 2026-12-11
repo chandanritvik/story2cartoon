@@ -1,0 +1,26 @@
+{
+  "name": "@story2cartoon/util",
+  "version": "0.1.0",
+  "description": "Seeded RNG, 1D value noise, easing and colour helpers used by the story2cartoon packages.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "random",
+    "seeded",
+    "noise",
+    "easing",
+    "color"
+  ],
+  "license": "MIT",
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/"
+  }
+}

@@ -1,0 +1,12 @@
+Title: Kite Race
+Characters:
+- Ivo: boy
+- Una: girl
+Scene: park, windy
+[Ivo flies a red kite]
+[Una flies a blue kite]
+Ivo: Mine is higher!
+Una: No, mine is!
+[Ivo lets go of the red kite]
+[Una lets go of the blue kite]
+Ivo (sad): Oops.

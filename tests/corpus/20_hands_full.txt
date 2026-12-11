@@ -1,0 +1,16 @@
+Title: Juggler
+Characters:
+- Moe: bear
+Scene: park
+[Moe holds an umbrella]
+[Moe picks up a balloon]
+[Moe eats an apple]
+[Moe reads a book]
+[Moe plays the guitar]
+[Moe juggles]
+[Moe drinks tea]
+[Moe lifts the box]
+[Moe pushes the box]
+[Moe eats a cookie]
+[Moe lets go of the balloon]
+Moe (happy): I did everything!

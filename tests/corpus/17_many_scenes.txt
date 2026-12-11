@@ -1,0 +1,37 @@
+Title: Tour
+Characters:
+- Ola: girl
+- Rex: dog
+Scene: park, morning
+Ola: We are at the park now.
+[Rex jumps]
+Scene: beach, day
+Ola: We are at the beach now.
+[Rex jumps]
+Scene: city, sunset
+Ola: We are at the city now.
+[Rex jumps]
+Scene: snow, night
+Ola: We are at the snow now.
+[Rex jumps]
+Scene: desert, day
+Ola: We are at the desert now.
+[Rex jumps]
+Scene: cave, night
+Ola: We are at the cave now.
+[Rex jumps]
+Scene: space, night
+Ola: We are at the space now.
+[Rex jumps]
+Scene: underwater, day
+Ola: We are at the underwater now.
+[Rex jumps]
+Scene: castle, evening
+Ola: We are at the castle now.
+[Rex jumps]
+Scene: home, night
+Ola: We are at the home now.
+[Rex jumps]
+Scene: forest, rain
+Ola: We are at the forest now.
+[Rex jumps]

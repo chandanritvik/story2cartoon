@@ -1,0 +1,22 @@
+Title: Pass It On
+Characters:
+- Ari: girl
+- Bea: girl
+- Cy: boy
+- Dot: cat
+Scene: park
+Props: red ball, gift
+[Ari picks up the red ball]
+[Ari throws the red ball to Bea]
+[Bea throws the red ball to Cy]
+[Cy throws the red ball to Dot]
+[Dot kicks the red ball to Ari]
+[Ari picks up the red ball]
+[Ari gives the red ball to Cy]
+[Cy drops the red ball]
+[Bea kicks the red ball]
+[Dot picks up the gift]
+[Dot gives the gift to Bea]
+[Bea gives the gift to Ari]
+[Ari gives the gift to Cy]
+Cy (happy): Thanks everyone!

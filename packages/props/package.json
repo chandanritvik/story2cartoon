@@ -1,0 +1,29 @@
+{
+  "name": "@story2cartoon/props",
+  "version": "0.1.0",
+  "description": "About 50 everyday objects drawn in code for canvas (phone, laptop, wine glass, suitcase, kite\u2026), with animation states and a word list to spot them in text.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "canvas",
+    "props",
+    "procedural",
+    "vector",
+    "nlp"
+  ],
+  "license": "MIT",
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@story2cartoon/util": "^0.1.0"
+  }
+}

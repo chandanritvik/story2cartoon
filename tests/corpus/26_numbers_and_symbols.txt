@@ -1,0 +1,9 @@
+Title: R2-D3 & C-4PO
+Characters:
+- R2: robot
+- Dr. Who: man
+Scene: space
+R2: 01001000 01101001!
+Dr. Who: What? 100% sure?? ...
+[R2 spins]
+[Dr. Who nods]

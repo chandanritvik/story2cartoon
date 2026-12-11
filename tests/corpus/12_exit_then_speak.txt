@@ -1,0 +1,12 @@
+Title: Gone
+Characters:
+- Lia: girl
+- Max: boy
+Scene: city
+Lia: I'm leaving.
+[Lia leaves]
+Lia: Wait, I forgot my bag!
+[Max waves]
+Max: Bye Lia!
+[Lia enters]
+Lia (happy): I'm back!

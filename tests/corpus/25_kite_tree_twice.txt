@@ -1,0 +1,16 @@
+Title: Stuck Again
+Characters:
+- Ada: girl
+- Rob: robot
+Scene: park
+Props: kite (stuck high in a tree), balloon (high on the roof)
+Ada: My kite is stuck!
+[Rob picks up the kite]
+[Rob gives the kite to Ada]
+[Ada flies the kite]
+[Ada lets go of the kite]
+Scene: park
+Props: kite (stuck high in a tree)
+[Rob picks up the kite]
+[Rob picks up the balloon]
+Rob: Again?!

@@ -1,0 +1,12 @@
+Title: Will and Rose
+Characters:
+- Will: boy
+- Rose: girl
+- Sky: robot
+Scene: beach
+Will: I will swim. Will you come, Rose?
+Rose: A rose is a flower, and I picked a rose today.
+[Rose picks up the flower]
+[Rose gives the flower to Will]
+Sky: The sky is blue. I am Sky.
+[Sky waves]

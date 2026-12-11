@@ -1,0 +1,16 @@
+{
+  "name": "story2cartoon",
+  "version": "0.6.0",
+  "description": "Type a story, get an animated 2D cartoon film with voices, music and sound, made entirely in code on your own computer.",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "python3 server.py",
+    "test": "npm test --workspaces && node tests/run.mjs 40",
+    "test:robust": "node tests/run.mjs 1500"
+  },
+  "license": "MIT"
+}

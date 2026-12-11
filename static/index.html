@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Story to Cartoon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="logo">🎬</span> Story <span class="arrow">→</span> Cartoon</div>
+    <div id="status" class="status">Ready</div>
+  </header>
+  <main>
+    <section class="left">
+      <div class="panel">
+        <div class="row between">
+          <h2>1 · Story</h2>
+          <select id="samples"><option value="">Load a sample…</option></select>
+        </div>
+        <textarea id="story" spellcheck="false" placeholder="Paste or write a story…"></textarea>
+        <details class="help">
+          <summary>Story format tips</summary>
+          <p>Plain prose works: quotes with <code>said Mia</code> become dialogue, everything else is narration. For more control use a script:</p>
+<pre>Title: My Story
+Characters:
+- Mia: little girl, curly red hair, yellow dress
+- Bolt: robot, blue
+Scene: forest, night, rain
+Narrator: It was a dark and stormy night.
+Mia (scared): Bolt? Where are you?
+[Bolt runs to Mia]
+Bolt (happy): Right here! (waves)</pre>
+          <p><b>Emotions:</b> happy, sad, angry, scared, surprised, laugh.</p>
+          <p><b>Places:</b> home, kitchen, bedroom, office, cafe/restaurant, classroom, library, shop/supermarket, hospital, train station, street, city, rooftop, workshop/garage, garden, park, farm, lake, forest, beach, snow, desert, castle, cave, space, underwater. <b>Times:</b> morning, day, sunset, night. <b>Weather:</b> rain, snow, wind.</p>
+          <p><b>Everyday actions:</b> walk, run, sit (on a chair indoors), pace, sigh, check the watch, call someone, text / check the phone, type on a laptop, take a photo, read the newspaper/letter, write a note, cook, pour, drink, eat, raise a glass (toast), water the plants, sweep, hammer/fix, carry a suitcase, give, hug, kiss, shake hands, propose (kneel with a ring), wave, nod, shrug… plus playful ones: jump, dance, throw/catch, kick, juggle, skip rope, fly a kite, magic.</p>
+          <p><b>Objects:</b> phone, laptop, newspaper, letter, map, book, camera, keys, bag, suitcase, briefcase, ticket, cup of coffee/tea, bottle, wine glass, plate of food, bread, cake, pot, umbrella, candle, ring box, photo, flowers, watering can, broom, hammer, toolbox, guitar, ball, kite, balloon, teddy bear… Use <code>Props:</code> under a scene to place objects in it.</p>
+          <p>With Orpheus you can add tags like <code>&lt;laugh&gt;</code> <code>&lt;sigh&gt;</code> <code>&lt;gasp&gt;</code> <code>&lt;chuckle&gt;</code>.</p>
+        </details>
+      </div>
+
+      <div class="panel">
+        <div class="row between"><h2>2 · Cast &amp; voices</h2><span id="castInfo" class="muted"></span></div>
+        <div class="row settings">
+          <label>Voice engine
+            <select id="engine">
+              <option value="orpheus">Orpheus (local neural, expressive)</option>
+              <option value="say">macOS say (fast)</option>
+              <option value="none">No voices (quick draft)</option>
+            </select>
+          </label>
+          <label>Narrator <select id="narratorVoice"></select></label>
+        </div>
+        <div id="cast" class="cast"></div>
+        <div class="row settings">
+          <label class="chk"><input type="checkbox" id="expressive" checked /> Expressive voice tags</label>
+          <label class="chk"><input type="checkbox" id="subtitles" checked /> Subtitles</label>
+          <label class="chk"><input type="checkbox" id="sfx" checked /> Sound effects</label>
+          <label class="vol">Music <input type="range" id="musicVol" min="0" max="1" step="0.05" value="0.55" /></label>
+        </div>
+        <div class="row settings">
+          <label>Score
+            <select id="musicStyle">
+              <option value="auto">Auto (fits the story)</option>
+              <option value="cinematic">Cinematic (piano &amp; strings)</option>
+              <option value="jazz">Jazz (Rhodes, upright bass, brushes)</option>
+              <option value="acoustic">Acoustic (fingerpicked guitar)</option>
+              <option value="lofi">Lo-fi (mellow beats)</option>
+              <option value="playful">Playful (family)</option>
+            </select>
+          </label>
+          <label>Look
+            <select id="look">
+              <option value="auto">Auto</option>
+              <option value="cinematic">Cinematic (letterbox, film grade)</option>
+              <option value="storybook">Storybook (bright, cartoon)</option>
+            </select>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section class="right">
+      <div class="stage">
+        <canvas id="screen" width="1280" height="720"></canvas>
+        <div id="overlay" class="overlay hidden"><div class="spinner"></div><div id="overlayText">Working…</div><div class="bar"><div id="overlayBar"></div></div></div>
+      </div>
+      <div class="controls">
+        <button id="play" class="icon" disabled title="Play / pause (space)">▶</button>
+        <input type="range" id="seek" min="0" max="1" step="0.001" value="0" disabled />
+        <span id="time" class="time">0:00 / 0:00</span>
+      </div>
+      <div class="row actions">
+        <button id="generate" class="primary">✨ Generate movie</button>
+        <div class="export">
+          <select id="res"><option value="1280x720">720p</option><option value="1920x1080" selected>1080p</option><option value="854x480">480p</option></select>
+          <select id="fps"><option>24</option><option selected>30</option><option>60</option></select>
+          <select id="quality"><option value="high">High quality</option><option value="medium">Medium</option><option value="small">Small file</option></select>
+          <button id="export" disabled>⬇ Export MP4</button>
+        </div>
+      </div>
+      <div id="exportResult" class="result hidden"></div>
+      <div id="scenes" class="scenes"></div>
+    </section>
+  </main>
+  <script type="importmap">
+  {
+    "imports": {
+      "@story2cartoon/util": "/packages/util/src/index.js",
+      "@story2cartoon/score": "/packages/score/src/index.js",
+      "@story2cartoon/lipsync": "/packages/lipsync/src/index.js",
+      "@story2cartoon/pose": "/packages/pose/src/index.js",
+      "@story2cartoon/cartoon-rig": "/packages/cartoon-rig/src/index.js",
+      "@story2cartoon/props": "/packages/props/src/index.js",
+      "@story2cartoon/strict-canvas": "/packages/strict-canvas/src/index.js",
+      "@story2cartoon/canvas-mp4": "/packages/canvas-mp4/src/index.js"
+    }
+  }
+  </script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

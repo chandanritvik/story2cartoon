@@ -1,0 +1,30 @@
+{
+  "name": "@story2cartoon/cartoon-rig",
+  "version": "0.1.0",
+  "description": "Procedural 2D cartoon characters for canvas: appearance from a text description (species, hair, clothes, accessories) and a vector rig with leg IK and expressive faces.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "canvas",
+    "character",
+    "rig",
+    "cartoon",
+    "procedural",
+    "2d"
+  ],
+  "license": "MIT",
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@story2cartoon/util": "^0.1.0"
+  }
+}

@@ -1,0 +1,15 @@
+# dependencies and local environments
+node_modules/
+.venv-tts
+.venv*/
+__pycache__/
+*.pyc
+
+# generated at runtime
+cache/
+exports/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

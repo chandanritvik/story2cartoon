@@ -1,0 +1,28 @@
+{
+  "name": "@story2cartoon/canvas-mp4",
+  "version": "0.1.0",
+  "description": "Frame-perfect canvas animation to MP4: render deterministic frames in the browser, stream JPEG batches, encode and mux with a soundtrack via ffmpeg in Node.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./node": "./src/node.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "canvas",
+    "mp4",
+    "ffmpeg",
+    "export",
+    "video",
+    "animation"
+  ],
+  "license": "MIT",
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/"
+  }
+}

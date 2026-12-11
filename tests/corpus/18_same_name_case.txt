@@ -1,0 +1,9 @@
+Title: Echo
+Characters:
+- Bo: boy
+Scene: park
+Bo: hi
+BO: HI
+bo: hi?
+[bo waves]
+[BO jumps]
